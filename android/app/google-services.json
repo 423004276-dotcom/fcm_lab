@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "163050839639",
+    "project_id": "flutterfcmlab",
+    "storage_bucket": "flutterfcmlab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163050839639:android:072cad3f59feea7bce0d12",
+        "android_client_info": {
+          "package_name": "com.example.fcm_lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGRhHMh2jX6C_bC8Z8jzQSM5p0YEAC1Uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
